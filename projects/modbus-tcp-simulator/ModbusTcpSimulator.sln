@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32104.313
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ModbusSim.Core", "src\ModbusSim.Core\ModbusSim.Core.csproj", "{DF182D54-FDED-4877-94D0-DC1FFB3035FE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ModbusSim.Wpf", "src\ModbusSim.Wpf\ModbusSim.Wpf.csproj", "{D544CFC2-1CEA-4046-B2A6-63AE29CEBC0A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF182D54-FDED-4877-94D0-DC1FFB3035FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF182D54-FDED-4877-94D0-DC1FFB3035FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF182D54-FDED-4877-94D0-DC1FFB3035FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF182D54-FDED-4877-94D0-DC1FFB3035FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D544CFC2-1CEA-4046-B2A6-63AE29CEBC0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D544CFC2-1CEA-4046-B2A6-63AE29CEBC0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D544CFC2-1CEA-4046-B2A6-63AE29CEBC0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D544CFC2-1CEA-4046-B2A6-63AE29CEBC0A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7FDD7B3B-48EF-4263-917F-BD09180371D4}
+	EndGlobalSection
+EndGlobal

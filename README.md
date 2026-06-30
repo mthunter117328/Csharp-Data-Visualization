@@ -70,6 +70,12 @@ Description | Screenshot
 **[Plotting Audio FFT](/dev/old/2019-06-08-audio-fft)** - This example continuously plots the frequency component of an audio input device. The [NAudio](https://github.com/naudio/NAudio) library is used to acquire the audio data and process the FFT and [ScottPlot](https://github.com/swharden/ScottPlot) is used for the plotting. | ![](/dev/old/2019-06-08-audio-fft/screenshot.gif)
 [**Microphone Level Monitor**](/dev/old/2021-07-03-console-microphone/) - This console application uses NAudio to continuously monitor the microphone and display audio levels by printing characters to the screen. Examples are provided for mono and stereo audio inputs. | ![](/dev/old/2021-07-03-console-microphone/microphone-mono.gif)
 
+## Industrial Automation Simulation
+
+Description | Screenshot
+---|---
+[**Modbus TCP PLC / HMI Simulator**](projects/modbus-tcp-simulator) - A WPF tool (built on [NModbus](https://github.com/NModbus/NModbus)) that simulates a PLC and an HMI talking over Modbus TCP, each with a counter (Holding Register) and a button (Coil). Either side can be switched between Master (Client) and Slave (Server) mode at runtime. | 
+
 ## Independent Projects
 
 Some code examples started in this repository and have matured into their own projects
